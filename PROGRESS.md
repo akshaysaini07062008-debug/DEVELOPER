@@ -16,12 +16,17 @@
 - Certificate: Earned
 - Certificate URL: https://www.hackerrank.com/certificates/2253b0581efe
 
+
 ## LeetCode
 
 - Profile URL: https://leetcode.com/u/yashboycyber/
+- Problems attempted: 2
+  - Two Sum (#1) - Solved, Editorial Read
+  - Palindrome Number (#9) - Solved, Editorial Read
 - Easy attempted: 2
 - Easy solved: 2
 - Medium attempted: 0
+
 
 ## freeCodeCamp
 
