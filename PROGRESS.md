@@ -24,7 +24,7 @@
 
 ## freeCodeCamp
 
-- Profile URL: Add your freeCodeCamp profile URL
+- Profile URL: https://leetcode.com/u/yashboycyber/
 - Current track: Responsive Web Design
 - Cat Photo App: Steps 1–15 completed
 - Cafe Menu: Steps 1–10 completed
