@@ -1,7 +1,7 @@
-Update coding platform progress
+
 # Coding Platform Progress Tracker
 
-# Updated: 5 December 2026
+# Updated: 6 December 2026
 
 ---
 
@@ -17,22 +17,23 @@ Update coding platform progress
 
 ## LeetCode
 
-- Profile URL: Not registered yet
+- Profile URL: Not confirmed
 - Easy attempted: 0
 - Easy solved: 0
 - Medium attempted: 0
 
 ## freeCodeCamp
 
-- Profile URL: Not registered yet
+- Profile URL: Add your freeCodeCamp profile URL
 - Current track: Responsive Web Design
-- Steps completed: 0 / 25
+- Cat Photo App: Steps 1–15 completed
+- Cafe Menu: Steps 1–10 completed
 
 ---
 
 ## Weekly Goals
 
-Week of 5 December 2026:
+Week of 6 December 2026:
 
 - [ ] 3 HackerRank Python problems
 - [ ] 1 LeetCode Easy problem
