@@ -18,10 +18,9 @@
 ## LeetCode
 
 - Profile URL: https://leetcode.com/u/yashboycyber/
-- Easy attempted: 0
-- Easy solved: 0
+- Easy attempted: 1
+- Easy solved: 1
 - Medium attempted: 0
-
 ## freeCodeCamp
 
 - Profile URL: Not added yet
