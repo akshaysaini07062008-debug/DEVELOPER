@@ -21,6 +21,7 @@
 - Easy attempted: 2
 - Easy solved: 2
 - Medium attempted: 0
+- 
 
 ## freeCodeCamp
 
