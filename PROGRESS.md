@@ -12,8 +12,9 @@
   - Say Hello, World!
   - Python If-Else
   - Arithmetic Operators
-- Skill test: Python (Basic) - Pending
-- Certificate: Pending
+- Skill test: Python (Basic) - Completed
+- Certificate: Earned
+- Certificate URL: https://www.hackerrank.com/certificates/2253b0581efe
 
 ## LeetCode
 
