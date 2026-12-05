@@ -21,6 +21,7 @@
 - Easy attempted: 2
 - Easy solved: 2
 - Medium attempted: 0
+
 ## freeCodeCamp
 
 - Profile URL: https://www.freecodecamp.org/fcc-7a289c47-ff9b-4ad3-a5f5-777f8ea873be
