@@ -1,4 +1,4 @@
-- - Profile URL: https://www.hackerrank.com/profile/akshaysaini07061
+
 # Coding Platform Progress Tracker
 
 # Updated: 6 December 2026
@@ -7,7 +7,7 @@
 
 ## HackerRank
 
-- Profile URL: Add your HackerRank profile URL
+- Profile URL: https://www.hackerrank.com/profile/akshaysaini07061
 - Problems solved: 3
   - Say Hello, World!
   - Python If-Else
@@ -17,14 +17,14 @@
 
 ## LeetCode
 
-- Profile URL: Not confirmed
+- Profile URL: https://leetcode.com/u/yashboycyber/
 - Easy attempted: 0
 - Easy solved: 0
 - Medium attempted: 0
 
 ## freeCodeCamp
 
-- Profile URL: https://leetcode.com/u/yashboycyber/
+- Profile URL: Not added yet
 - Current track: Responsive Web Design
 - Cat Photo App: Steps 1–15 completed
 - Cafe Menu: Steps 1–10 completed
