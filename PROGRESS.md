@@ -1,4 +1,20 @@
+---
 
+## Developer Portfolio Project Progress
+
+- [x] Linux system documentation
+- [x] Bash system information script
+- [x] Bash directory information script
+- [x] Sample JSON API data
+- [x] Python JSON reader program
+- [x] Personal portfolio website
+- [x] Main README.md
+- [x] Learning roadmap
+- [ ] Project screenshots
+- [ ] Final project documentation
+
+---
+Created by **Akshay Saini**
 # Coding Platform Progress Tracker
 
 # Updated: 6 December 2026
