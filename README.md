@@ -61,3 +61,23 @@ See [PROGRESS.md](PROGRESS.md).
 
 ---
 Created by **Akshay Saini**
+
+## How to Run
+
+### Python JSON Reader
+Run: `python3 API/read_api.py`
+
+### Bash Scripts
+Run: `bash ShellScripts/system_info.sh`
+
+Run: `bash ShellScripts/directory_info.sh`
+
+## Project Evidence
+All project screenshots are available in the `Screenshots/` folder.
+
+## Future Improvements
+- Learn advanced Python.
+- Explore API integrations.
+- Build practical cybersecurity projects.
+- Improve Linux and Bash skills.
+
