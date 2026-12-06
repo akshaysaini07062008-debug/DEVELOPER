@@ -1,0 +1,14 @@
+
+{
+  "student": {
+    "name": "Akshay Saini",
+    "course": "B.Tech Cyber Security",
+    "skills": [
+      "Python",
+      "Linux",
+      "Git",
+      "GitHub"
+    ],
+    "goal": "Future Cyber Security Professional"
+  }
+}
