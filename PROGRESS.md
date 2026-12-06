@@ -10,7 +10,7 @@
 - [x] Personal portfolio website
 - [x] Main README.md
 - [x] Learning roadmap
-- [ ] Project screenshots
+- [x] Project screenshots
 - [ ] Final project documentation
 
 ---
